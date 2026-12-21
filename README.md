@@ -26,7 +26,7 @@ deterministic and pixel-perfect, so your brand never drifts.
 The plugin brings the imejis MCP and all the skills in one step:
 
 ```
-/plugin marketplace add MediaAssist/imejis-mcp
+/plugin marketplace add imejis/mcp
 /plugin install imejis@imejis
 ```
 
@@ -34,10 +34,20 @@ Then open `/mcp`, pick **imejis** and sign in once. Ask for what you want to
 make, for example *"Make a week of Instagram posts for my bakery"*, and Claude
 loads the right skill by itself.
 
+From a terminal, the same install is:
+
+```bash
+claude plugin marketplace add imejis/mcp
+claude plugin install imejis@imejis
+```
+
+To get new skills later, run `/plugin marketplace update imejis`. To remove
+the plugin, run `/plugin uninstall imejis@imejis`.
+
 **Other agents** (Cursor, Codex, Gemini CLI and any skills-aware agent):
 
 ```bash
-npx skills add MediaAssist/imejis-mcp
+npx skills add imejis/mcp
 ```
 
 Then connect the MCP with your agent's own steps, under [Connect](#connect).
@@ -45,8 +55,8 @@ Then connect the MCP with your agent's own steps, under [Connect](#connect).
 **By hand:**
 
 ```bash
-git clone https://github.com/MediaAssist/imejis-mcp.git
-cp -r imejis-mcp/skills/* ~/.claude/skills/
+git clone https://github.com/imejis/mcp.git
+cp -r mcp/skills/* ~/.claude/skills/
 claude mcp add --transport http imejis https://api.imejis.io/api/mcp
 ```
 
