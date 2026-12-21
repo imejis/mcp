@@ -9,7 +9,7 @@
     "url": "https://www.imejis.io"
   },
   "homepage": "https://www.imejis.io/agents",
-  "repository": "https://github.com/MediaAssist/imejis-mcp",
+  "repository": "https://github.com/imejis/mcp",
   "license": "MIT",
   "keywords": [
     "imejis",
